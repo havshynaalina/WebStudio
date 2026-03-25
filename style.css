@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+}
+
+:root {
+    --primary-color: #2F303A;
+    --secondary-color: #757575;
+    --blue-color: #2196F3;
+    --additional-text-color: #757575;
+}
+
